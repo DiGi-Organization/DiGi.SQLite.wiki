@@ -2,6 +2,8 @@
 
 Local SQLite database connectors, entity mappings, and local migration tools for offline persistence.
 
+* **Target Framework:** `netstandard2.0`
+
 ### 🔗 Dependencies
 *   [DiGi.Core](https://github.com/ZiolkowskiJakub/DiGi.Core/wiki)
 
