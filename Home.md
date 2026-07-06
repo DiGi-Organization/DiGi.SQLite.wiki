@@ -1,5 +1,3 @@
-# DiGi.SQLite Wiki
-
 Local SQLite database connectors, entity mappings, and local migration tools for offline persistence.
 
 * **Target Framework:** `netstandard2.0`
